@@ -17,4 +17,4 @@ Pull in cruise/cast/Niskin information from the BATS cast sheets (using ```getCC
 ## 4 September 2026
 We have the need for a place to store misc. code bits that we use to organize sequence data. This is *not* the code used to make a database. 
 
-```prepSeqSubmission.ipynb``` --> prepare the Excel file used to submit samples to Dalhousise for sequencing
+```SeqSubmission_basic.ipynb``` --> prepare the Excel file used to submit samples to Dalhousise for sequencing
